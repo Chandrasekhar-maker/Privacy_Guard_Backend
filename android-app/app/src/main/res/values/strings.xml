@@ -1,0 +1,4 @@
+<resources>
+    <string name="accessibility_service_description">Detects selected chat layouts locally and shows a privacy curtain when the phone is shaken. It does not read or save message text.</string>
+    <string name="accessibility_config_description">Checks selected app screen structure to identify a likely chat. Message text is not read or stored.</string>
+</resources>

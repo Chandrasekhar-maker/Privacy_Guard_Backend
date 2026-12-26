@@ -9,5 +9,9 @@ venv/
 *.egg-info/
 dist/
 build/
+local.properties
+/.gradle-home/
+**/.gradle/
+**/.idea/
 .DS_Store
 *.log
